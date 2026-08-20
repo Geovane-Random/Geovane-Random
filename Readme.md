@@ -11,7 +11,7 @@ Sou um **Engenheiro de Software** iniciante. Meu maior interese é o desenvolvim
 Atualmente, dedico meus estudos e projetos às seguintes áreas:
 
 * **Front-end & Mobile:** **React** e **JavaScript** (incluindo React Native) para criar experiências móveis nativas e dinâmicas.
-* **Back-end:** **Java** para desenvolvimento de APIs robustas e escaláveis.
+* **Back-end:** **Python** para desenvolvimento de plicações robustas e escaláveis.
 
 Além do desenvolvimento, sou um colaborador ativo na comunidade, contribuindo com **traduções de Inglês (EN-US) para Português (PT-BR)**.
 
