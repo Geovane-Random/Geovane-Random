@@ -2,35 +2,28 @@
 
 ### 🚀 Desenvolvedor Fullstack Mobile | Engenheiro de Software
 
-Sou um **Engenheiro de Software** iniciante. Meu maior interese é o desenvolvimento **Fullstack Mobile**, atuando desde a lógica de backend até a interface do usuário em dispositivos móveis e web.
+Sou um **Engenheiro de Software** em início de carreira. Meu foco principal é o desenvolvimento **Fullstack Mobile**, atuando desde a lógica de back-end até a interface em dispositivos móveis e web.
 
 ---
 
-### 💡 Minhas Tecnologias e Focos
+### 💡 Tecnologias e Focos
 
-Atualmente, dedico meus estudos e projetos às seguintes áreas:
-
-* **Front-end & Mobile:** **Dart-Flutter**
-* **Back-end:** **Python** para desenvolvimento de aplicações e testes de Software escaláveis.
-
+- **Front-end & Mobile:** Dart, Flutter
+- **Back-end & Qualidade:** Python (APIs, automação e testes de software)
 
 ---
 
-### 📊 Estatísticas e Atividade no GitHub
+### 📊 Atividade no GitHub
 
-Minhas estatísticas de contribuição e as linguagens que mais utilizo em meus projetos públicos:
+> Nota: serviços externos de estatísticas (`github-readme-stats` e `streak-stats`) podem falhar por *rate limit* ou indisponibilidade. Se quiser zero dependência externa, prefira SVGs gerados via GitHub Actions no próprio repo.
 
 | Estatísticas Gerais | Linguagens Principais |
 | :---: | :---: |
-| ![Geovane-Random's Stats](https://github-readme-stats.vercel.app/api?username=Geovane-Random&theme=gotham&show_icons=true&hide_border=true&count_private=true) | ![Geovane-Random's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Geovane-Random&theme=gotham&show_icons=true&hide_border=true&layout=compact) |
+| ![Geovane-Random's Stats](https://github-readme-stats.vercel.app/api?username=Geovane-Random&theme=gotham&show_icons=true&hide_border=true) | ![Geovane-Random's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Geovane-Random&theme=gotham&show_icons=true&hide_border=true&layout=compact) |
 
-#### 📈 Contribuições Diárias (Streaks)
-![Geovane-Random's Streak](https://github-readme-streak-stats.herokuapp.com/?user=Geovane-Random&theme=gotham&hide_border=true)
 ---
 
-### 📫 Conecte-se Comigo
+### 📫 Conecte-se comigo
 
-* LinkedIn https://www.linkedin.com/in/geovane-sousa-da-silva-8241401aa/
-
-
-
+- [LinkedIn](https://www.linkedin.com/in/geovane-sousa-da-silva-8241401aa/)
+- [GitHub](https://github.com/Geovane-Random)
