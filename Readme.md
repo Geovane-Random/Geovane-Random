@@ -6,7 +6,11 @@ Sou um **Engenheiro de Software** em início de carreira. Meu foco principal é 
 
 ---
 
-### 💡 Tecnologias e Focos
+### 💡 Tecnologias e Linguagens
+
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 - **Front-end & Mobile:** Dart, Flutter
 - **Back-end & Qualidade:** Python (APIs, automação e testes de software)
@@ -14,8 +18,6 @@ Sou um **Engenheiro de Software** em início de carreira. Meu foco principal é 
 ---
 
 ### 📊 Atividade no GitHub
-
-> Os cards de *stats* e *top-langs* ficaram de fora por indisponibilidade das instâncias públicas; o *streak* abaixo usa a rota atual do `demolab.com`.
 
 #### 📈 Contribuições Diárias (Streaks)
 [![Geovane-Random's Streak](https://streak-stats.demolab.com/?user=Geovane-Random&theme=gotham&hide_border=true)](https://streak-stats.demolab.com/?user=Geovane-Random&theme=gotham&hide_border=true)
