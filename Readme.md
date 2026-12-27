@@ -15,12 +15,10 @@ Sou um **Engenheiro de Software** em início de carreira. Meu foco principal é 
 
 ### 📊 Atividade no GitHub
 
-> Nota: serviços externos de estatísticas (`github-readme-stats` e `streak-stats`) podem falhar por *rate limit* ou indisponibilidade. Se quiser zero dependência externa, prefira SVGs gerados via GitHub Actions no próprio repo.
+> Os cards de *stats* e *top-langs* ficaram de fora por indisponibilidade das instâncias públicas; o *streak* abaixo usa a rota atual do `demolab.com`.
 
-| Estatísticas Gerais | Linguagens Principais |
-| :---: | :---: |
-| ![Geovane-Random's Stats](https://github-readme-stats.vercel.app/api?username=Geovane-Random&theme=gotham&show_icons=true&hide_border=true) | ![Geovane-Random's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Geovane-Random&theme=gotham&show_icons=true&hide_border=true&layout=compact) |
-https://streak-stats.demolab.com/?user=Geovane-Random&theme=gotham&hide_border=true](https://streak-stats.demolab.com/?user=Geovane-Random&theme=gotham&hide_border=true
+#### 📈 Contribuições Diárias (Streaks)
+[![Geovane-Random's Streak](https://streak-stats.demolab.com/?user=Geovane-Random&theme=gotham&hide_border=true)](https://streak-stats.demolab.com/?user=Geovane-Random&theme=gotham&hide_border=true)
 
 ---
 
