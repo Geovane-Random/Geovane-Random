@@ -20,6 +20,7 @@ Sou um **Engenheiro de Software** em início de carreira. Meu foco principal é 
 | Estatísticas Gerais | Linguagens Principais |
 | :---: | :---: |
 | ![Geovane-Random's Stats](https://github-readme-stats.vercel.app/api?username=Geovane-Random&theme=gotham&show_icons=true&hide_border=true) | ![Geovane-Random's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Geovane-Random&theme=gotham&show_icons=true&hide_border=true&layout=compact) |
+https://streak-stats.demolab.com/?user=Geovane-Random&theme=gotham&hide_border=true](https://streak-stats.demolab.com/?user=Geovane-Random&theme=gotham&hide_border=true
 
 ---
 
